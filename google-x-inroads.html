@@ -101,7 +101,8 @@ button{font-family:inherit}
 .vitem{display:flex;flex-direction:column;gap:14px}
 .vitem .num{display:flex;align-items:baseline;gap:10px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D9C6FA;margin:0}
 .vitem .num b{font-weight:900;font-size:22px;letter-spacing:-.03em;color:#FFFAC9;text-transform:none}
-@media (max-width:980px){.nav-links{display:none}.menu-btn{display:inline-flex}.step{grid-template-columns:1fr;gap:6px}}
+@media (max-width:1140px){.nav-links{display:none}.menu-btn{display:inline-flex}}
+@media (max-width:980px){.step{grid-template-columns:1fr;gap:6px}}
 @media (max-width:640px){.outline{-webkit-text-stroke:1.2px currentColor}.clink small{min-width:0}.nav-contact-label{display:none}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.nav-in{gap:8px}.lang{padding:0 10px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.has-io .rv:not(.in){opacity:1;transform:none}.has-io .rv-mask:not(.in){clip-path:none}}
 /* ===== mobile polish (iPhone / Android) ===== */
@@ -175,7 +176,7 @@ button{font-family:inherit}
 <main>
 <section style="background: #232129">
 <div class="wrap phero">
-<p class="lbl" style="color: #D9C6FA"><span class="es">02 — INROADS de México · Community Manager e IT Support · feb 2023 — feb 2024</span><span class="en">02 — INROADS de México · Community Manager &amp; IT Support · Feb 2023 — Feb 2024</span></p>
+<p class="lbl" style="color: #D9C6FA"><span class="es">03 — INROADS de México · Community Manager e IT Support · feb 2023 — feb 2024</span><span class="en">03 — INROADS de México · Community Manager &amp; IT Support · Feb 2023 — Feb 2024</span></p>
 <h1 class="giant" data-fx="" style="font-size: clamp(56px, 12vw, 196px)"><span style="display: block"><sc-for list="{{t1}}" as="l" hint-placeholder-count="8"><span class="hl" data-l="">{{l.c}}</span></sc-for></span><span class="outline" style="display: block; color: #D9C6FA">INROADS</span></h1>
 <p class="rv" style="margin: 0; font-size: clamp(18px, 1.7vw, 24px); max-width: 700px; line-height: 1.45; color: #D9C6FA"><span class="es">Contenido para una comunidad de <span style="color: #FFFAC9; font-weight: 800">+2,000 becarios</span> junto a Grow with Google: caso de éxito, video corporativo y piezas de contenido.</span><span class="en">Content for a community of <span style="color: #FFFAC9; font-weight: 800">2,000+ interns</span> alongside Grow with Google: a success story, a corporate video and content pieces.</span></p>
 <div class="facts rv">
@@ -197,6 +198,7 @@ button{font-family:inherit}
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <span class="chip fill">Community management</span><span class="chip">IT Support</span><span class="chip">Video</span><span class="chip"><span class="es">Comunidad</span><span class="en">Community</span></span>
 </div>
+<a class="btn" href="social-media.html#inroads" style="align-self: flex-start"><span class="es">Ver el feed de Instagram</span><span class="en">See the Instagram feed</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
 </div>
 <div class="rv-mask" style="flex: 1 1 480px; min-width: 0">
 <div class="land" data-media="" data-cur="ver">
@@ -238,7 +240,7 @@ button{font-family:inherit}
 </div>
 <a class="next" href="regio-operadora.html" data-cur="ver"><span class="lbl"><span class="es">Siguiente</span><span class="en">Next</span></span><b>Regio Operadora →</b></a>
 <footer style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; letter-spacing: .2em; text-transform: uppercase">
-<span><span class="es">Danna Tomás · Creativa digital</span><span class="en">Danna Tomás · Digital creative</span></span><a href="index.html" style="text-decoration: none">← {{t.home}}</a>
+<span><span class="es">Danna Tomás · Creativa digital · Social media designer</span><span class="en">Danna Tomás · Digital creative · Social media designer</span></span><a href="index.html" style="text-decoration: none">← {{t.home}}</a>
 </footer>
 </div>
 </section>
@@ -327,7 +329,7 @@ class Component extends DCLogic {
   }
   kitVals() {
     const s = this.state, en = s.lang === 'en', L = this.L.bind(this);
-    const pages = [['sandmade', 'Sandmade', 'Sandmade', 'sandmade.html'], ['inroads', 'Google x INROADS', 'Google x INROADS', 'google-x-inroads.html'], ['regio', 'Regio Operadora', 'Regio Operadora', 'regio-operadora.html'], ['ugc', 'UGC', 'UGC', 'ugc.html'], ['modelaje', 'Modelaje', 'Modeling', 'modelaje.html'], ['sobre', 'Sobre mí', 'About me', 'sobre-mi.html']];
+    const pages = [['sandmade', 'Sandmade', 'Sandmade', 'sandmade.html'], ['social', 'Social Media', 'Social Media', 'social-media.html'], ['inroads', 'Google x INROADS', 'Google x INROADS', 'google-x-inroads.html'], ['regio', 'Regio Operadora', 'Regio Operadora', 'regio-operadora.html'], ['ugc', 'UGC', 'UGC', 'ugc.html'], ['modelaje', 'Modelaje', 'Modeling', 'modelaje.html'], ['sobre', 'Sobre mí', 'About me', 'sobre-mi.html']];
     return {
       lang: s.lang,
       esCls: en ? '' : 'on', enCls: en ? 'on' : '',

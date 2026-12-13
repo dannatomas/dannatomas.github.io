@@ -103,7 +103,8 @@ button{font-family:inherit}
 .vitem{display:flex;flex-direction:column;gap:14px}
 .vitem .num{display:flex;align-items:baseline;gap:10px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#2E0B5E;margin:0}
 .vitem .num b{font-weight:900;font-size:22px;letter-spacing:-.03em;color:#232129;text-transform:none}
-@media (max-width:980px){.nav-links{display:none}.menu-btn{display:inline-flex}.step{grid-template-columns:1fr;gap:6px}}
+@media (max-width:1140px){.nav-links{display:none}.menu-btn{display:inline-flex}}
+@media (max-width:980px){.step{grid-template-columns:1fr;gap:6px}}
 @media (max-width:640px){.outline{-webkit-text-stroke:1.2px currentColor}.clink small{min-width:0}.nav-contact-label{display:none}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.nav-in{gap:8px}.lang{padding:0 10px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.has-io .rv:not(.in){opacity:1;transform:none}.has-io .rv-mask:not(.in){clip-path:none}}
 /* ===== mobile polish (iPhone / Android) ===== */
@@ -177,7 +178,7 @@ button{font-family:inherit}
 <main>
 <section style="background: #232129">
 <div class="wrap phero">
-<p class="lbl" style="color: #D9C6FA"><span class="es">03 — Regio Operadora Mayorista · Social Media &amp; Content Strategist · mar 2024 — mar 2026</span><span class="en">03 — Regio Operadora Mayorista · Social Media &amp; Content Strategist · Mar 2024 — Mar 2026</span></p>
+<p class="lbl" style="color: #D9C6FA"><span class="es">04 — Regio Operadora Mayorista · Social Media &amp; Content Strategist · mar 2024 — mar 2026</span><span class="en">04 — Regio Operadora Mayorista · Social Media &amp; Content Strategist · Mar 2024 — Mar 2026</span></p>
 <h1 class="giant" data-fx="" style="font-size: clamp(56px, 12vw, 196px)"><span style="display: block"><sc-for list="{{t1}}" as="l" hint-placeholder-count="5"><span class="hl" data-l="">{{l.c}}</span></sc-for></span><span class="outline" style="display: block; color: #D9C6FA">Operadora</span></h1>
 <p class="rv" style="margin: 0; font-size: clamp(18px, 1.7vw, 24px); max-width: 720px; line-height: 1.45; color: #D9C6FA"><span class="es">Marketing turístico <span style="color: #FFFAC9; font-weight: 800">B2B para agentes de viaje</span>: estrategia de contenido, campañas para destinos nacionales e internacionales, eventos y cobertura en vivo.</span><span class="en">B2B travel marketing <span style="color: #FFFAC9; font-weight: 800">for travel agents</span>: content strategy, campaigns for domestic and international destinations, events and live coverage.</span></p>
 <div class="facts rv">
@@ -266,7 +267,7 @@ button{font-family:inherit}
 </div>
 <a class="next" href="ugc.html" data-cur="ver"><span class="lbl"><span class="es">Siguiente</span><span class="en">Next</span></span><b>UGC →</b></a>
 <footer style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; letter-spacing: .2em; text-transform: uppercase">
-<span><span class="es">Danna Tomás · Creativa digital</span><span class="en">Danna Tomás · Digital creative</span></span><a href="index.html" style="text-decoration: none">← {{t.home}}</a>
+<span><span class="es">Danna Tomás · Creativa digital · Social media designer</span><span class="en">Danna Tomás · Digital creative · Social media designer</span></span><a href="index.html" style="text-decoration: none">← {{t.home}}</a>
 </footer>
 </div>
 </section>
@@ -355,7 +356,7 @@ class Component extends DCLogic {
   }
   kitVals() {
     const s = this.state, en = s.lang === 'en', L = this.L.bind(this);
-    const pages = [['sandmade', 'Sandmade', 'Sandmade', 'sandmade.html'], ['inroads', 'Google x INROADS', 'Google x INROADS', 'google-x-inroads.html'], ['regio', 'Regio Operadora', 'Regio Operadora', 'regio-operadora.html'], ['ugc', 'UGC', 'UGC', 'ugc.html'], ['modelaje', 'Modelaje', 'Modeling', 'modelaje.html'], ['sobre', 'Sobre mí', 'About me', 'sobre-mi.html']];
+    const pages = [['sandmade', 'Sandmade', 'Sandmade', 'sandmade.html'], ['social', 'Social Media', 'Social Media', 'social-media.html'], ['inroads', 'Google x INROADS', 'Google x INROADS', 'google-x-inroads.html'], ['regio', 'Regio Operadora', 'Regio Operadora', 'regio-operadora.html'], ['ugc', 'UGC', 'UGC', 'ugc.html'], ['modelaje', 'Modelaje', 'Modeling', 'modelaje.html'], ['sobre', 'Sobre mí', 'About me', 'sobre-mi.html']];
     return {
       lang: s.lang,
       esCls: en ? '' : 'on', enCls: en ? 'on' : '',
